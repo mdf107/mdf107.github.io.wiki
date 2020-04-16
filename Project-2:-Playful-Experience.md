@@ -1,9 +1,4 @@
-### Maxim Fisher
-### Professor Rodriguez
-### Physical Computing
-### April 15, 2020
-
-# Project 2 Ping Pong Pop A Shot
+# Ping Pong Pop-A-Shot
 
 ## Description: 
 I chose to construct a mini Pop-A-Shot game using household items given our current circumstances.  The initial plan was to utilize the swivel function of the Arduino code and a 3D-printed “arm” to make the game harder.  Due to the absence of a 3D printer and sufficient pieces to implement the Arduino physically, I was only able to physically build the Pop-A-Shot game.  
