@@ -20,7 +20,9 @@ I chose to construct a mini Pop-A-Shot game using household items given our curr
 1. Had I had a working Arduino with the desired 3D printed arm, I would have used double-sided tape to place this beneath the rim so that the rotating arm could challenge the player’s shot. The arm would fit into the 8.8mm hole on the servo horn and extend vertically upward where it would widen into a paddle shape. 
 
 ## Code (Inputs/Outputs):
-// Include the Servo library 
+// Include the Servo library
+***
+ 
 #include <Servo.h> 
 // Declare the Servo pin 
 int servoPin = 3; 
