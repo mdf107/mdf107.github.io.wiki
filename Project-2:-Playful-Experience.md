@@ -8,7 +8,7 @@
 ## Description: 
 I chose to construct a mini Pop-A-Shot game using household items given our current circumstances.  The initial plan was to utilize the swivel function of the Arduino code and a 3D-printed “arm” to make the game harder.  Due to the absence of a 3D printer and sufficient pieces to implement the Arduino physically, I was only able to physically build the Pop-A-Shot game.  
 
-## View all of this project's images and videos [here](https://drive.google.com/drive/folders/1ctyluEmcLsBg7eLyfI1NdNU_DY0IGsnp?usp=sharing)
+## View all of this project's images, videos, and assets [here](https://drive.google.com/drive/folders/1ctyluEmcLsBg7eLyfI1NdNU_DY0IGsnp?usp=sharing)
 
 ## The Build:
 First, using a knife, I created the base of the project by cutting wedges of the box
@@ -19,7 +19,7 @@ Next, using staples, double-sided tape, and a knife, springs from pens, and plas
 
 Had I had a working Arduino with the desired 3D printed arm, I would have used double-sided tape to place this beneath the rim so that the rotating arm could challenge the player’s shot. The arm would fit into the 8.8mm hole on the servo horn and extend vertically upward where it would widen into a paddle shape. 
 
-## Code: 
+## Code (Inputs/Outputs): 
 // Include the Servo library 
 #include <Servo.h> 
 // Declare the Servo pin 
