@@ -21,8 +21,7 @@ I chose to construct a mini Pop-A-Shot game using household items given our curr
 
 ## Code (Inputs/Outputs):
 // Include the Servo library
-***
- 
+
 #include <Servo.h> 
 // Declare the Servo pin 
 int servoPin = 3; 
