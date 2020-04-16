@@ -8,6 +8,8 @@
 ## Description: 
 I chose to construct a mini Pop-A-Shot game using household items given our current circumstances.  The initial plan was to utilize the swivel function of the Arduino code and a 3D-printed “arm” to make the game harder.  Due to the absence of a 3D printer and sufficient pieces to implement the Arduino physically, I was only able to physically build the Pop-A-Shot game.  
 
+## View all of this project's images and videos [here](https://drive.google.com/drive/folders/1ctyluEmcLsBg7eLyfI1NdNU_DY0IGsnp?usp=sharing)
+
 ## The Build:
 First, using a knife, I created the base of the project by cutting wedges of the box
 
