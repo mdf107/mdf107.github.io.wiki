@@ -2,7 +2,7 @@
 # Description:
 I chose to construct a robotic hand using household items given our current circumstances. This is important during the COVID 19 pandemic because it could take the place of human contact on doorknobs or other possibly contaminated materials. The initial plan was to utilize the swivel function of the Arduino code and many 3D-printed “tubes” to feed the strings through serving as the joints and "tendons" of the hand. Due to the absence of a 3D printer and sufficient pieces to implement the Arduino physically, I was only able to physically build the robotic hand.
 
-## View all of this project's images, videos, and assets here
+# View all of this project's images, videos, and assets [here](https://drive.google.com/drive/folders/1nQ3TCfQbolEjdpBagoa-QRfRgFqb6m7n?usp=sharing)
 
 # The Build:
 First, using a knife and scissors, I created the hand by cutting out a tracing of my own hand from cardboard.
