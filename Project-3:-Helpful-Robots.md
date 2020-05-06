@@ -17,7 +17,7 @@ Fifth, I tied each string (tendon) to the blade of the servo motor so that when 
 
 Had I had a working Arduino with the desired 3D printed pieces, I would have had a more functional hand with a little bit more autonomy and flexibility without the fear of fastenings coming loose.
 
-Code (Inputs/Outputs):
+# Code (Inputs/Outputs):
 // Include the Servo library
 
 #include <Servo.h>
